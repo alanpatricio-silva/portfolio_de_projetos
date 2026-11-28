@@ -49,16 +49,22 @@
 
     <!-- Header Fixo -->
     <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800 transition-colors duration-300">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center space-x-3 group">
-                <img src="images/logo.png" onerror="this.onerror=null; this.src='https://placehold.co/80x80/0284c7/ffffff?text=AP';" alt="Logo AP" class="w-10 h-10 rounded-xl shadow-lg shadow-sky-500/20 group-hover:scale-105 transition-transform object-cover">
-                <div>
-                    <span class="font-bold text-sm sm:text-base tracking-tight block">Portfólio de Projetos</span>
-                    <span class="text-xs text-sky-600 dark:text-sky-400 font-medium block">Análise de Dados & BI</span>
-                </div>
-            </a>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-2">
+            <div class="flex items-center space-x-2 sm:space-x-3 min-w-0">
+                <!-- Botão Menu Mobile (Lado Esquerdo) -->
+                <button id="mobile-menu-btn" aria-label="Abrir Menu" class="lg:hidden w-8 h-8 sm:w-9 sm:h-9 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-all shrink-0">
+                    <i class="fa-solid fa-bars text-base sm:text-lg"></i>
+                </button>
+                <a href="#" class="flex items-center space-x-2 sm:space-x-3 group min-w-0">
+                    <img src="images/logo.png" onerror="this.onerror=null; this.src='https://placehold.co/80x80/0284c7/ffffff?text=AP';" alt="Logo AP" class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl shadow-lg shadow-sky-500/20 group-hover:scale-105 transition-transform object-cover shrink-0">
+                    <div class="min-w-0">
+                        <span class="font-bold text-xs sm:text-base tracking-tight leading-tight block truncate">Portfólio de Projetos</span>
+                        <span class="text-[10px] sm:text-xs text-sky-600 dark:text-sky-400 font-medium leading-tight block truncate">Análise de Dados & BI</span>
+                    </div>
+                </a>
+            </div>
 
-            <div class="flex items-center space-x-4 sm:space-x-6">
+            <div class="flex items-center space-x-2 sm:space-x-6 shrink-0">
                 <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium">
                     <a href="#sobre" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Sobre mim</a>
                     <a href="#habilidades" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Habilidades</a>
@@ -68,24 +74,20 @@
                     <a href="#contato" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Contato</a>
                 </nav>
 
-                <div class="flex items-center space-x-3 border-l pl-4 border-slate-200 dark:border-slate-800">
-                    <!-- Botão Menu Mobile -->
-                    <button id="mobile-menu-btn" aria-label="Abrir Menu" class="lg:hidden w-9 h-9 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-all">
-                        <i class="fa-solid fa-bars text-lg"></i>
-                    </button>
-                    <a href="https://www.linkedin.com/in/alan-patricio/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-all">
-                        <i class="fa-brands fa-linkedin-in text-base"></i>
+                <div class="flex items-center space-x-1.5 sm:space-x-3 border-l pl-2 sm:pl-4 border-slate-200 dark:border-slate-800">
+                    <a href="https://www.linkedin.com/in/alan-patricio/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-all">
+                        <i class="fa-brands fa-linkedin-in text-sm sm:text-base"></i>
                     </a>
-                    <a href="https://github.com/alanpatricio-silva" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-9 h-9 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-all">
-                        <i class="fa-brands fa-github text-base"></i>
+                    <a href="https://github.com/alanpatricio-silva" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-all">
+                        <i class="fa-brands fa-github text-sm sm:text-base"></i>
                     </a>
-                    <a href="mailto:alan.ptrc@gmail.com" aria-label="E-mail" class="w-9 h-9 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-all">
-                        <i class="fa-regular fa-envelope text-base"></i>
+                    <a href="mailto:alan.ptrc@gmail.com" aria-label="E-mail" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-all">
+                        <i class="fa-regular fa-envelope text-sm sm:text-base"></i>
                     </a>
 
-                    <button id="theme-toggle" aria-label="Alternar modo escuro/claro" class="w-9 h-9 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-all">
-                        <i id="theme-toggle-dark-icon" class="fa-solid fa-moon hidden text-base"></i>
-                        <i id="theme-toggle-light-icon" class="fa-solid fa-sun hidden text-base"></i>
+                    <button id="theme-toggle" aria-label="Alternar modo escuro/claro" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-all">
+                        <i id="theme-toggle-dark-icon" class="fa-solid fa-moon hidden text-sm sm:text-base"></i>
+                        <i id="theme-toggle-light-icon" class="fa-solid fa-sun hidden text-sm sm:text-base"></i>
                     </button>
                 </div>
             </div>
@@ -96,7 +98,7 @@
     <div id="sidebar-backdrop" class="hidden lg:hidden fixed inset-0 bg-slate-950/60 backdrop-blur-sm z-50 transition-opacity duration-300 opacity-0"></div>
 
     <!-- Sidebar Lateral (Off-Canvas Menu) para Mobile e Janela Minimizada -->
-    <aside id="mobile-sidebar" class="lg:hidden fixed top-0 right-0 h-full w-72 sm:w-80 bg-white dark:bg-slate-900 border-l border-slate-200 dark:border-slate-800 shadow-2xl z-50 transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col justify-between">
+    <aside id="mobile-sidebar" class="lg:hidden fixed top-0 left-0 h-full w-72 sm:w-80 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 shadow-2xl z-50 transform -translate-x-full transition-transform duration-300 ease-in-out flex flex-col justify-between">
         <div>
             <!-- Cabeçalho da Sidebar -->
             <div class="h-20 px-6 flex items-center justify-between border-b border-slate-200 dark:border-slate-800">
@@ -660,7 +662,7 @@
             requestAnimationFrame(() => {
                 sidebarBackdrop.classList.remove('opacity-0');
                 sidebarBackdrop.classList.add('opacity-100');
-                mobileSidebar.classList.remove('translate-x-full');
+                mobileSidebar.classList.remove('-translate-x-full');
             });
             document.body.style.overflow = 'hidden';
         }
@@ -668,7 +670,7 @@
         function closeSidebar() {
             sidebarBackdrop.classList.remove('opacity-100');
             sidebarBackdrop.classList.add('opacity-0');
-            mobileSidebar.classList.add('translate-x-full');
+            mobileSidebar.classList.add('-translate-x-full');
             setTimeout(() => {
                 sidebarBackdrop.classList.add('hidden');
             }, 300);
